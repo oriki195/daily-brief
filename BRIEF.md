@@ -21,12 +21,13 @@ Discard anything whose page date you can't confirm as recent.
 | israel | ישראל | Israel | lead + 3–4 | ynet, הארץ, ישראל היום, מעריב, וואלה, כאן, N12, Times of Israel |
 | world | עולם | World | lead + 2 + "בקצרה" (4–5 items) | Reuters, AP, BBC, Euronews, Al Jazeera, Anadolu |
 | ai | בינה מלאכותית וטק | AI & Tech | lead + 2 + "בקצרה" | The Verge, TechCrunch, Ars Technica, company blogs, AI newsletters, Hacker News |
+| llm | LLM והסקה | LLM & Inference | lead + 2 + "בקצרה" | model releases (open and closed weights: size, context, price per million tokens), inference engines (llama.cpp, vLLM, SGLang, Ollama, TensorRT-LLM), serving/quantization techniques, inference hardware and local-AI boxes. Sources: Hugging Face blog, GitHub releases, LMSYS, Simon Willison, Latent Space, Hacker News, vendor blogs |
 | il-tech | הייטק ישראלי | Israeli tech | lead + 2 | גיקטיים, כלכליסט, גלובס, ynet כלכלה |
 | gadgets | גאדג'טים | Gadgets | lead + 2 + "בקצרה" | The Verge, Engadget, GSMArena, 9to5Mac, Android Authority, Notebookcheck |
 | markets | שוק ההון | Markets | 1 | כלכליסט, גלובס, TheMarker: TASE close (TA-35/125/90, notable movers, bonds, shekel if available). Add a Wall St line if there was a US session. |
 | science | מדע | Science | lead + 1 | ScienceDaily, Phys.org, Quanta, Universe Today, Nature news. Physics and space preferred. |
 
-Ori likes gadgets and AI coding/agents; bias those sections toward developer-relevant items.
+Ori likes gadgets, AI coding/agents and LLM inference (a major section — give it real depth: what changed, numbers, why it matters to someone running models); bias those sections toward developer-relevant items.
 
 ## 2. "איך זה סוקר" coverage block
 For the **Israel lead** (and a second Israel story or a world story when outlets clearly diverge),

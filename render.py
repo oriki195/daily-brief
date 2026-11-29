@@ -155,7 +155,7 @@ TEMPLATE = Template("""<!doctype html>
       <div class="cov-h"><span>{{ a.coverage.title }}</span><span class="cov-n">{{ a.coverage.note }}</span></div>
       {% for t in a.coverage.tiles %}<div class="tile"><div class="tile-o">{{ t.outlet }}<span class="kind">{{ t.kind }}</span></div><div class="tile-a">{{ t.angle }}</div><div class="tile-e">{{ t.emphasis }}</div></div>{% endfor %}
     </div>{% endif %}
-    <div class="src">{{ a.source }}{% if a.url %} · <a href="https://{{ a.url }}">↗ {{ a.url.split('/')[0] }}</a>{% endif %}</div>
+    <div class="src">{{ a.source }}{% if a.url %} · <bdi dir="ltr"><a href="https://{{ a.url }}">↗ {{ a.url.split("/")[0] }}</a></bdi>{% endif %}</div>
   </article>
   {% endfor %}
   {% if loop.last %}<div class="end">— ◆ —</div>{% endif %}
