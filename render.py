@@ -109,6 +109,16 @@ ul.brief li { margin: 0 0 3.5pt; text-align: start; }
 ul.brief li::before { content: "■  "; font-size: 5pt; vertical-align: 1.5pt; }
 .src { font: 500 6.4pt 'Heebo'; color: #333; margin-top: 2pt; letter-spacing: .02em; }
 .src a { border-bottom: .4pt solid #666; }
+.cov { margin: 5pt 0 3pt; border-top: 1.4pt solid #000; padding-top: 3pt; font-size: 0; }
+.cov-h { font: 800 8pt 'Heebo'; margin-bottom: 3pt; overflow: hidden; }
+.cov-n { font: 400 6pt 'Heebo'; color: #444; float: left; padding-top: 1.5pt; }
+.tile { display: inline-block; vertical-align: top; width: 48.5%%; box-sizing: border-box; border: .7pt solid #000;
+        padding: 3pt 4pt; margin: 0 0 3pt; min-height: 52pt; break-inside: avoid; font-size: 8pt; line-height: 1.3; }
+.tile:nth-of-type(odd) { margin-left: 3%%; }
+.tile-o { font: 800 7.6pt 'Heebo'; margin-bottom: 1.5pt; }
+.kind { font: 500 5.8pt 'Heebo'; border: .5pt solid #000; padding: 0 2pt; margin-right: 3pt; }
+.tile-a { font-family: 'Frank Ruhl Libre'; font-size: 8.4pt; }
+.tile-e { font: 400 7pt 'Heebo'; color: #222; margin-top: 2pt; }
 .end { text-align: center; font: 900 10pt 'Playfair Display'; margin-top: 6pt; }
 """
 
@@ -141,6 +151,10 @@ TEMPLATE = Template("""<!doctype html>
     {% if a.dek %}<div class="dek">{{ a.dek }}</div>{% endif %}
     {% if a.brief %}<ul class="brief">{% for b in a.body %}<li>{{ b }}</li>{% endfor %}</ul>
     {% else %}{% for b in a.body %}<p>{{ b }}</p>{% endfor %}{% endif %}
+    {% if a.coverage %}<div class="cov">
+      <div class="cov-h"><span>{{ a.coverage.title }}</span><span class="cov-n">{{ a.coverage.note }}</span></div>
+      {% for t in a.coverage.tiles %}<div class="tile"><div class="tile-o">{{ t.outlet }}<span class="kind">{{ t.kind }}</span></div><div class="tile-a">{{ t.angle }}</div><div class="tile-e">{{ t.emphasis }}</div></div>{% endfor %}
+    </div>{% endif %}
     <div class="src">{{ a.source }}{% if a.url %} · <a href="https://{{ a.url }}">↗ {{ a.url.split('/')[0] }}</a>{% endif %}</div>
   </article>
   {% endfor %}
