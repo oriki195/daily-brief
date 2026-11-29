@@ -8,16 +8,16 @@
       "text": "10:00 — פגישת נתניהו–איזנקוט בקריה, תיפתח בעדכון ביטחוני"
     },
     {
-      "lang": "en",
-      "text": "Spain votes — polls open 09:00–20:00 local; PP leads in final surveys"
+      "lang": "he",
+      "text": "ספרד בוחרת — הקלפיות פתוחות 09:00–20:00 שעון מקומי; ה-PP מוביל בסקרים האחרונים"
     },
     {
-      "lang": "en",
-      "text": "Dec 1 — Apple rumored to bring back Product(RED) hardware"
+      "lang": "he",
+      "text": "1 בדצמבר — אפל צפויה להחזיר מוצרי Product(RED), לפי שמועות"
     },
     {
-      "lang": "en",
-      "text": "Cyber Monday — “Make Amazon Pay” protests continue through tomorrow"
+      "lang": "he",
+      "text": "סייבר מאנדיי — מחאות \"Make Amazon Pay\" נמשכות עד מחר"
     }
   ],
   "sections": [
@@ -110,48 +110,48 @@
     },
     {
       "id": "world",
-      "lang": "en",
-      "title": "World",
-      "title_alt": "עולם",
+      "lang": "he",
+      "title": "עולם",
+      "title_alt": "World",
       "articles": [
         {
           "lead": true,
-          "headline": "Spain votes in a snap election that could end the Sánchez era",
-          "dek": "Final polls put the PP first, with a PP–Vox pact the likeliest route to a majority",
+          "headline": "ספרד בוחרת היום בבחירות מוקדמות שעשויות לסיים את עידן סנצ'ס",
+          "dek": "הסקרים האחרונים: ה-PP ראשונה, ושותפות PP–Vox היא הדרך הסבירה לרוב",
           "body": [
-            "More than 38.6 million Spaniards are eligible to vote today, after a 15-day campaign and a Saturday “day of reflection” during which candidates were barred from campaigning. Polling stations are open from 9am to 8pm.",
-            "Poll averages before the publication ban had the conservative Partido Popular around 31%, the Socialists around 29% and far-right Vox near 18%. No party is expected to win an outright majority; the most likely path to government is the PP with Vox support, which would end eight years of Socialist rule under Pedro Sánchez.",
-            "Sánchez spent the final days proposing a tax on fortunes above €100 million to fund child benefits, housing and public services, and warning that a PP–Vox government would roll back progressive policies. The Socialists are counting on high turnout and a late surge."
+            "יותר מ-38.6 מיליון ספרדים זכאים להצביע היום, אחרי קמפיין של 15 יום ו\"יום הרהור\" בשבת שבו נאסר על המועמדים לקיים פעילות בחירות. הקלפיות פתוחות מ-9:00 עד 20:00.",
+            "ממוצע הסקרים לפני איסור הפרסום: המפלגה העממית (PP) השמרנית סביב 31%, הסוציאליסטים סביב 29% וווקס מהימין הקיצוני קרוב ל-18%. אף מפלגה לא צפויה לזכות ברוב מוחלט; הדרך הסבירה ביותר לממשלה היא PP בתמיכת ווקס, מה שיסיים שמונה שנות שלטון סוציאליסטי בהובלת פדרו סנצ'ס.",
+            "סנצ'ס הקדיש את הימים האחרונים להצעת מס על הונות של מעל 100 מיליון אירו למימון קצבאות ילדים, דיור ושירותים ציבוריים, ולאזהרה שממשלת PP–Vox תחזיר לאחור מדיניות פרוגרסיבית. הסוציאליסטים מקווים לשיעור הצבעה גבוה ולזינוק של הרגע האחרון."
           ],
           "source": "Euronews · Particle · Gazette Life",
           "url": "euronews.com/2026/11/28/spain-heads-into-decisive-election-as-campaigning-falls-silent"
         },
         {
-          "headline": "Saudi-led coalition intercepts more Houthi missiles, vows response",
+          "headline": "הקואליציה בהובלת סעודיה יירטה טילים נוספים של החות'ים ומאיימת בתגובה",
           "body": [
-            "Air defences intercepted and destroyed three ballistic missiles fired early Sunday toward the Eastern Province and Riyadh, coalition spokesman Turki al-Maliki said. Debris fell after two interceptions; no civilian injuries were reported. The coalition said its aircraft also destroyed a launch pad in Saada, in northern Yemen.",
-            "It is the latest in an escalating series. On Saturday the coalition reported four more missiles, and earlier this month a Houthi strike damaged Riyadh’s Public Investment Fund tower."
+            "מערכות ההגנה יירטו והשמידו שלושה טילים בליסטיים ששוגרו לפנות בוקר לעבר המחוז המזרחי ולעבר ריאד, כך מסר דובר הקואליציה טורקי אל-מאלכי. רסיסים נפלו אחרי שניים מהיירוטים; לא דווח על נפגעים אזרחיים. לדברי הקואליציה, מטוסיה השמידו גם משגר בסעדה שבצפון תימן.",
+            "זהו האירוע האחרון בסדרה מסלימה: בשבת דיווחה הקואליציה על ארבעה טילים נוספים, ומוקדם יותר החודש פגיעה של החות'ים גרמה נזק למגדל קרן ההשקעות הציבורית (PIF) בריאד."
           ],
           "source": "NST/Anadolu · Kuwait Times · Al Arabiya",
           "url": "nst.com.my/world/world/2026/11/1588209"
         },
         {
-          "headline": "“Make Amazon Pay” protests run through Cyber Monday",
+          "headline": "מחאות \"Make Amazon Pay\" נמשכות עד סייבר מאנדיי",
           "body": [
-            "Amazon workers and allied unions are striking and protesting in dozens of countries from Black Friday through Cyber Monday, organised by UNI Global Union and Progressive International. Demands cover pay, conditions, taxation and environmental impact; Germany’s Verdi union has led walkouts at multiple warehouses."
+            "עובדי אמזון ואיגודים שותפים שובתים ומפגינים בעשרות מדינות מהבלאק פריידיי ועד סייבר מאנדיי, ביוזמת UNI Global Union ו-Progressive International. הדרישות נוגעות לשכר, תנאי עבודה, מיסוי והשפעה סביבתית; איגוד ורדי בגרמניה הוביל שביתות במספר מחסנים."
           ],
           "source": "Euronews · ABC News",
           "url": "euronews.com"
         },
         {
-          "headline": "In brief",
+          "headline": "בקצרה",
           "brief": true,
           "body": [
-            "Peru — Eight people were killed in a military helicopter crash; the pilot was the only survivor.",
-            "Mexico — UN rapporteur Francesca Albanese arrived after Costa Rica denied her entry, and challenged former president Rodrigo Chaves to back his claims against her.",
-            "Falklands — Argentina lost its bid to halt offshore oil drilling.",
-            "Russia — Putin unveiled the country’s newest nuclear-powered submarine.",
-            "Albania — Protesters clashed with police while demanding the prime minister’s resignation."
+            "פרו — שמונה בני אדם נהרגו בהתרסקות מסוק צבאי; הטייס היה הניצול היחיד.",
+            "מקסיקו — הכתבת המיוחדת של האו\"ם פרנצ'סקה אלבנזה הגיעה למקסיקו אחרי שקוסטה ריקה סירבה להכניס אותה, ודרשה מהנשיא לשעבר רודריגו צ'אבס להציג ראיות לטענותיו נגדה.",
+            "איי פוקלנד — ארגנטינה הפסידה בניסיון לעצור קידוחי נפט ימיים.",
+            "רוסיה — פוטין חשף את הצוללת הגרעינית החדשה ביותר של המדינה.",
+            "אלבניה — מפגינים התעמתו עם המשטרה בדרישה להתפטרות ראש הממשלה."
           ],
           "source": "Anadolu · Euronews",
           "url": "aa.com.tr/en/world/morning-briefing-nov-29-2026/4141754"
@@ -160,46 +160,46 @@
     },
     {
       "id": "ai",
-      "lang": "en",
-      "title": "AI & Tech",
-      "title_alt": "בינה מלאכותית",
+      "lang": "he",
+      "title": "בינה מלאכותית וטק",
+      "title_alt": "AI & Tech",
       "articles": [
         {
           "lead": true,
-          "headline": "Google to agents: use MCP for Workspace, or get cut off",
-          "dek": "Enforcement starts 1 February 2027; direct REST calls from agents won’t be allowed",
+          "headline": "גוגל לסוכנים: תעבדו דרך MCP מול Workspace, או שתיחסמו",
+          "dek": "האכיפה מתחילה ב-1 בפברואר 2027; קריאות REST ישירות מסוכנים לא יותרו",
           "body": [
-            "Google says AI agents must reach Workspace data through its MCP servers or the Workspace CLI rather than calling REST APIs directly. Technical enforcement begins on 1 February 2027. The MCP servers cover Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks, with Keep coming soon.",
-            "Access moves to two tiers: a free Standard tier with published rate limits, and a Scaled tier that bills usage above daily free allowances from 1 April 2027. Google says more than 99% of active developers already fit in Standard. Both paths ship with user confirmations and audit logging on by default, plus new admin controls over agents.",
-            "Practical takeaway: if anything you build calls Gmail or Drive APIs directly from an agent, plan the migration in January."
+            "גוגל מודיעה שסוכני AI יצטרכו לגשת לנתוני Workspace דרך שרתי ה-MCP שלה או דרך Workspace CLI, ולא בקריאות ישירות ל-REST API. האכיפה הטכנית תתחיל ב-1 בפברואר 2027. שרתי ה-MCP מכסים את Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat ו-Tasks, ו-Keep בדרך.",
+            "הגישה עוברת לשתי רמות: Standard חינמית עם מגבלות קצב מפורסמות, ו-Scaled שתחייב על שימוש מעבר למכסה היומית החל מ-1 באפריל 2027. לדברי גוגל, יותר מ-99% מהמפתחים הפעילים כבר נמצאים ברמת Standard. בשני המסלולים אישורי משתמש ויומן ביקורת מופעלים כברירת מחדל, לצד בקרות חדשות למנהלים על סוכנים.",
+            "בשורה התחתונה: אם משהו שבנית קורא ישירות ל-API של Gmail או Drive מתוך סוכן — כדאי לתכנן את המעבר כבר בינואר."
           ],
           "source": "Sam on AI",
           "url": "samonai.substack.com/p/ai-brief-november-28-2026"
         },
         {
-          "headline": "Nvidia halts server shipments to four Southeast Asian countries",
+          "headline": "אנבידיה עוצרת משלוחי שרתים לארבע מדינות בדרום-מזרח אסיה",
           "body": [
-            "According to the FT, Nvidia told manufacturing partners to stop shipping servers with its chips to Malaysia, Singapore, Thailand and Indonesia, following new US export-licensing rules aimed at routes Chinese firms may use. It is unclear whether the halt is temporary. Separately, Nvidia reinstated Jensen Huang as CEO on 23 November, after his resignation earlier this month."
+            "לפי ה-FT, אנבידיה הורתה לשותפי הייצור להפסיק לשלוח שרתים עם השבבים שלה למלזיה, סינגפור, תאילנד ואינדונזיה, בעקבות כללי רישוי יצוא אמריקאיים חדשים שמכוונים לנתיבים שחברות סיניות עשויות להשתמש בהם. לא ברור אם העצירה זמנית. בנפרד, אנבידיה החזירה את ג'נסן הואנג לתפקיד המנכ\"ל ב-23 בנובמבר, אחרי התפטרותו מוקדם יותר החודש."
           ],
           "source": "Sam on AI / FT",
           "url": "samonai.substack.com/p/ai-brief-november-28-2026"
         },
         {
-          "headline": "OpenAI countersues Apple over trade secrets",
+          "headline": "OpenAI מגישה תביעה נגדית נגד אפל בטענה לגניבת סודות מסחריים",
           "body": [
-            "In California federal court, OpenAI accused Apple of stealing trade secrets and discouraging hardware suppliers from working with it, saying Apple rehired a former OpenAI employee with access to its device roadmap. Apple denied the claims and called them a distraction from its own lawsuit. Neither side’s allegations have been proven."
+            "בבית המשפט הפדרלי בקליפורניה האשימה OpenAI את אפל בגניבת סודות מסחריים ובהרתעת ספקי חומרה מלעבוד איתה, וטענה שאפל החזירה לעבודה עובד לשעבר של OpenAI שנחשף למפת הדרכים של המכשיר שלה. אפל הכחישה וכינתה את הטענות הסחת דעת מהתביעה שלה עצמה. הטענות של שני הצדדים טרם הוכחו."
           ],
           "source": "Sam on AI",
           "url": "samonai.substack.com/p/ai-brief-november-28-2026"
         },
         {
-          "headline": "Models & rules, briefly",
+          "headline": "מודלים ורגולציה, בקצרה",
           "brief": true,
           "body": [
-            "GPT-6.2 reached the ChatGPT Chat tab on 23 November, after earlier landing in ChatGPT Work and Codex.",
-            "Gemini 4 Neon slots between Carbon and Hydrogen: $3 / $15 per million tokens, 1M-token context.",
-            "Kenya’s data regulator says agents shouldn’t pay, transfer money or share personal data without documented human approval (guidance, not law).",
-            "Japan plans to amend its 2025 AI law to add penalties and require advanced providers to defend against cyberattacks."
+            "GPT-6.2 הגיע ללשונית Chat ב-ChatGPT ב-23 בנובמבר, אחרי שהושק קודם ב-ChatGPT Work וב-Codex.",
+            "Gemini 4 Neon ממוקם בין Carbon ל-Hydrogen: 3$ / 15$ למיליון טוקנים, חלון הקשר של מיליון טוקנים.",
+            "רגולטור הגנת המידע בקניה: סוכנים לא אמורים לשלם, להעביר כסף או לשתף מידע אישי בלי אישור אנושי מתועד (הנחיה, לא חוק).",
+            "יפן מתכננת לתקן את חוק ה-AI שלה מ-2025 כך שיכלול עונשים, ולחייב ספקים מתקדמים להתגונן מפני מתקפות סייבר."
           ],
           "source": "AI weekly briefs · Glonce",
           "url": "glonce.com/digest/week/2026-11-23/"
@@ -242,45 +242,45 @@
     },
     {
       "id": "gadgets",
-      "lang": "en",
-      "title": "Gadgets",
-      "title_alt": "גאדג׳טים",
+      "lang": "he",
+      "title": "גאדג'טים",
+      "title_alt": "Gadgets",
       "articles": [
         {
           "lead": true,
-          "headline": "Nvidia’s RTX Spark lands in mini PCs, from $4,399",
-          "dek": "A 20-core Grace CPU, Blackwell GPU and up to 128GB unified memory in a box built to run big models locally",
+          "headline": "RTX Spark של אנבידיה מגיע למחשבי מיני, החל מ-4,399$",
+          "dek": "מעבד Grace עם 20 ליבות, GPU מסדרת Blackwell ועד 128GB זיכרון מאוחד — בקופסה שנועדה להריץ מודלים גדולים מקומית",
           "body": [
-            "After debuting in laptops earlier this year, Nvidia’s Arm-based RTX Spark N1X chip is now shipping in compact desktops from Asus, Dell and MSI, with Acer, Gigabyte, HP and Microsoft’s Surface RTX Spark Dev Box to follow. Every model shares the same silicon: a 20-core Grace CPU, a Blackwell RTX GPU, up to 128GB of unified memory, about 1 petaflop of AI compute and 10GbE networking.",
-            "Pricing: MSI’s EdgeMesa N AI+ starts at $4,399 with 64GB and runs $7,499 with 128GB; the Asus ProArt GR1X starts at $4,499 with 64GB and 1TB. Dell’s XPS RTX Spark Desktop has no published price yet. They run Windows on Arm and are pitched at developers running large models and always-on agents without the cloud."
+            "אחרי הבכורה במחשבים ניידים מוקדם יותר השנה, שבב RTX Spark N1X מבוסס ARM של אנבידיה נשלח עכשיו במחשבים שולחניים קומפקטיים של Asus, Dell ו-MSI, ו-Acer, Gigabyte, HP ו-Surface RTX Spark Dev Box של מיקרוסופט בדרך. לכל הדגמים אותו סיליקון: מעבד Grace עם 20 ליבות, GPU מסוג Blackwell RTX, עד 128GB זיכרון מאוחד, כפטה-פלופ אחד של כוח AI ורשת 10GbE.",
+            "מחירים: EdgeMesa N AI+ של MSI מתחיל ב-4,399$ עם 64GB ומגיע ל-7,499$ עם 128GB; ProArt GR1X של Asus מתחיל ב-4,499$ עם 64GB ו-1TB. ל-XPS RTX Spark Desktop של Dell עדיין אין מחיר מפורסם. הם מריצים Windows on Arm ומכוונים למפתחים שמריצים מודלים גדולים וסוכנים שפועלים כל הזמן — בלי ענן."
           ],
           "source": "NewsLantern · SparkNherd · Crypto Briefing",
           "url": "newslantern.com/news/24824"
         },
         {
-          "headline": "iPhone 18 slips to spring; the Pro gets water-filled cooling",
+          "headline": "אייפון 18 נדחה לאביב; לדגם ה-Pro קירור במים",
           "body": [
-            "The iPhone 18, iPhone Air 2 and iPhone 18e are all now tipped for February or March 2027. Dummy units suggest the Air 2 adds an ultrawide lens in a stretched camera bar. The 18 Pro and Pro Max use vapor chambers with deionized water welded into the aluminium frame; the Air and base models don’t."
+            "אייפון 18, אייפון Air 2 ואייפון 18e צפויים כעת כולם בפברואר או מרץ 2027. דגמי דמה מרמזים שה-Air 2 יקבל עדשה רחבה במיוחד בפס מצלמות מוארך. ה-18 Pro וה-Pro Max משתמשים בתאי אדים עם מים מזוקקים שמרותכים לשלדת האלומיניום; ל-Air ולדגמי הבסיס אין את זה."
           ],
           "source": "HiTech Reports",
           "url": "hitechreports.com/category/gadgets"
         },
         {
-          "headline": "EEG headphones and a phone-free tracker",
+          "headline": "אוזניות EEG ותג מעקב שלא צריך טלפון",
           "body": [
-            "Neurable One ANC headphones hide 12 dry EEG sensors in the ear cushions, at $449 with no subscription. Google’s $30 Pixel Tag is now global: it works without an Android phone, is IP67, and has a replaceable battery ($99.99 for four)."
+            "אוזניות ה-ANC של Neurable One מסתירות 12 חיישני EEG יבשים בכריות האוזניים, ב-449$ ללא מנוי. תג ה-Pixel Tag של גוגל ב-30$ זמין עכשיו בכל העולם: עובד בלי טלפון אנדרואיד, עמיד ברמת IP67 ועם סוללה מתחלפת (99.99$ לרביעייה)."
           ],
           "source": "HiTech Reports",
           "url": "hitechreports.com/category/gadgets"
         },
         {
-          "headline": "Quick hits",
+          "headline": "בקצרה",
           "brief": true,
           "body": [
-            "Apple may revive Product(RED) on 1 December with red HomePod mini 2, AirPods Max 2, AirTag and accessories.",
-            "iOS 27.3 beta adds deeper Siri integration via App Intents, a relaunched Health app and vertical tabs in Safari; public release expected in December.",
-            "Samsung’s 14.6-inch Galaxy Tab S12 Ultra and the S12+ go on sale globally this week.",
-            "iPhone Duo teardowns show two cells, 2,962 and 1,921 mAh; Apple’s $229 battery service doesn’t say whether it covers both."
+            "אפל עשויה להחזיר את Product(RED) ב-1 בדצמבר עם HomePod mini 2 ו-AirPods Max 2 באדום, AirTag ואביזרים.",
+            "בטא של iOS 27.3 מוסיפה שילוב עמוק יותר של Siri דרך App Intents, אפליקציית Health מחודשת ולשוניות אנכיות בספארי; הגרסה הציבורית צפויה בדצמבר.",
+            "ה-Galaxy Tab S12 Ultra בגודל 14.6 אינץ' וה-S12+ של סמסונג יוצאים למכירה עולמית השבוע.",
+            "פירוקים של iPhone Duo חושפים שני תאי סוללה, 2,962 ו-1,921 mAh; בשירות הסוללה של אפל ב-229$ לא מפורט אם הוא מכסה את שניהם."
           ],
           "source": "Business Standard · HiTech Reports",
           "url": "hitechreports.com/category/gadgets"
@@ -308,25 +308,25 @@
     },
     {
       "id": "science",
-      "lang": "en",
-      "title": "Science",
-      "title_alt": "מדע",
+      "lang": "he",
+      "title": "מדע",
+      "title_alt": "Science",
       "articles": [
         {
           "lead": true,
-          "headline": "Physicists send a message through a brick wall — with gravity",
-          "dek": "A 1950s elevator, a 1.8-tonne counterweight and a gravimeter in the bathroom next door",
+          "headline": "פיזיקאים שלחו הודעה דרך קיר לבנים — באמצעות כבידה",
+          "dek": "מעלית משנות ה-50, משקל נגד של 1.8 טון וגרבימטר בשירותים הסמוכים",
           "body": [
-            "University of Queensland researchers moved an elevator’s counterweight between two floors to modulate the local gravitational field, and a spring-based gravimeter in the adjacent bathroom read the changes as bits. They sent the word “Gravity” as 49 bits of 7-bit ASCII, roughly 0.7 m through a brick wall, and every bit decoded correctly.",
-            "The catch is bandwidth: the old lift managed 1 bit per minute, so one word took about an hour. The point, published in Science Advances, is that unlike electromagnetic signals, gravity can’t be screened by Faraday cages or attenuated by matter. Data rate scales with how much mass you can move, how fast, and how sensitive the detector is."
+            "חוקרים מאוניברסיטת קווינסלנד הזיזו את משקל הנגד של מעלית בין שתי קומות כדי לשנות את שדה הכבידה המקומי, וגרבימטר מבוסס קפיץ בשירותים הסמוכים קרא את השינויים כביטים. הם שלחו את המילה \"Gravity\" כ-49 ביטים בקידוד ASCII של 7 ביט, למרחק של כ-0.7 מטר דרך קיר לבנים — וכל הביטים פוענחו נכון.",
+            "המגבלה היא רוחב הפס: המעלית הישנה הגיעה לביט אחד בדקה, כך שמילה אחת לקחה כשעה. הנקודה, שפורסמה ב-Science Advances, היא שבניגוד לאותות אלקטרומגנטיים, אי אפשר לחסום כבידה בכלוב פאראדיי והיא לא נחלשת במעבר דרך חומר. קצב הנתונים תלוי בכמה מסה אפשר להזיז, כמה מהר, ובכמה רגיש הגלאי."
           ],
           "source": "EurekAlert · IFLScience · Science Advances",
           "url": "arxiv.org/abs/2511.16710"
         },
         {
-          "headline": "Euclid, the galaxy telescope, keeps finding other things",
+          "headline": "Euclid, טלסקופ הגלקסיות, ממשיך למצוא דברים אחרים",
           "body": [
-            "ESA’s Euclid, built to map distant galaxies and dark energy, found its first previously unknown comet. It also turned up a record-setting quasar, beating the previous record by about 40 million years."
+            "טלסקופ Euclid של סוכנות החלל האירופית, שנבנה למפות גלקסיות רחוקות ואנרגיה אפלה, גילה את השביט הראשון שלו שלא היה מוכר קודם. הוא גם מצא קוואזר ששובר שיא — מוקדם בכ-40 מיליון שנה מהשיא הקודם."
           ],
           "source": "ScienceDaily · Universe Today",
           "url": "universetoday.com"

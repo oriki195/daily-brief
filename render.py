@@ -137,7 +137,7 @@ TEMPLATE = Template("""<!doctype html>
     {% for s in d.sections %}<a href="#{{ s.id }}"><span class="pg" data-t="#{{ s.id }}"></span><span class="en">{{ s.title if s.lang=='en' else s.title_alt }}</span><span class="he">{{ s.title if s.lang=='he' else s.title_alt }}</span></a>
     {% endfor %}
   </div>
-  <div class="colophon">Articles appear in their source language · tap ↗ to open the original</div>
+  <div class="colophon" dir="rtl">כתבות ממקורות באנגלית תורגמו · לחצו ↗ למקור</div>
 </div>
 
 {% for s in d.sections %}
