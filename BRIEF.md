@@ -24,7 +24,7 @@ Discard anything whose page date you can't confirm as recent.
 | llm | LLM והסקה | LLM & Inference | lead + 2 + "בקצרה" | model releases (open and closed weights: size, context, price per million tokens), inference engines (llama.cpp, vLLM, SGLang, Ollama, TensorRT-LLM), serving/quantization techniques, inference hardware and local-AI boxes. Sources: Hugging Face blog, GitHub releases, LMSYS, Simon Willison, Latent Space, Hacker News, vendor blogs |
 | il-tech | הייטק ישראלי | Israeli tech | lead + 2 | גיקטיים, כלכליסט, גלובס, ynet כלכלה |
 | gadgets | גאדג'טים | Gadgets | lead + 2 + "בקצרה" | The Verge, Engadget, GSMArena, 9to5Mac, Android Authority, Notebookcheck |
-| markets | שוק ההון | Markets | 1 | כלכליסט, גלובס, TheMarker: TASE close (TA-35/125/90, notable movers, bonds, shekel if available). Add a Wall St line if there was a US session. |
+| markets | שוק ההון | Markets | analysis piece (+ optional "שווה להבין") | **Analysis, not price moves.** See section 2b. Sources: analysis and columns in TheMarker, כלכליסט, גלובס, Bloomberg, FT, Reuters (incl. Breakingviews), WSJ (Heard on the Street), Bank of Israel / Fed statements |
 | science | מדע | Science | lead + 1 | ScienceDaily, Phys.org, Quanta, Universe Today, Nature news. Physics and space preferred. |
 
 Ori likes gadgets, AI coding/agents and LLM inference (a major section — give it real depth: what changed, numbers, why it matters to someone running models); bias those sections toward developer-relevant items.
@@ -40,6 +40,23 @@ outlets (ynet, הארץ, ישראל היום, מעריב, וואלה, ערוץ 7
 
 No left/right labels on outlets and no verdict of our own: let the framings sit side by side.
 Use an even number of tiles (4 or 6).
+
+## 2b. Markets: analysis, not a price report
+Ori finds daily index moves uninteresting. He wants to understand **what is driving markets and why**.
+- **Lead (required):** one analysis piece, 3–4 paragraphs, on the single most important market theme right now
+  (e.g. the AI-chip selloff, a Fed or Bank of Israel rate decision, the political effect on TASE, the shekel,
+  a big earnings surprise). Structure:
+  1. What happened, in one or two sentences with at most 2–3 numbers.
+  2. Why: the drivers and mechanism (rates, earnings, flows, politics, positioning), explained plainly.
+  3. The debate: what different analysts or houses argue, bull and bear, each attributed by name or outlet.
+  4. What to watch next: concrete upcoming dates or data (rate decision, earnings, CPI) and what each outcome would mean.
+- **"במספרים" (optional):** a single brief line before the lead, e.g. TA-35, S&P 500, Nasdaq, USD/ILS with
+  daily %. Skip it if the data isn't readily available. Never write "data not found".
+- **"שווה להבין" (optional, about twice a week):** a short explainer (1–2 paragraphs) of a concept behind the
+  news (e.g. why a weak jobs report can move rate expectations, what a bond yield tells you, what "positioning" means).
+- **Don't repeat:** read the previous issue's markets section. Don't reuse its theme unless there's a real new
+  development, and then focus on what's new.
+- No buy/sell/hold recommendations and no forecasts in our own voice. Present others' views, attributed.
 
 ## 3. Writing rules
 - **Everything in Hebrew**, including articles from English sources (translate and summarize). Keep
