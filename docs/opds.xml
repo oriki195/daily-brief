@@ -2,9 +2,16 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:daily-brief:catalog</id>
   <title>The Daily Brief</title>
-  <updated>2026-12-07T04:31:34Z</updated>
+  <updated>2026-12-08T04:35:01Z</updated>
   <link rel="self" href="https://oriki195.github.io/daily-brief/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://oriki195.github.io/daily-brief/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>The Daily Brief — 2026-12-08</title>
+    <id>urn:daily-brief:2026-12-08</id>
+    <updated>2026-12-08T05:00:00Z</updated>
+    <author><name>The Daily Brief</name></author>
+    <link rel="http://opds-spec.org/acquisition" href="https://oriki195.github.io/daily-brief/issues/brief-2026-12-08.pdf" type="application/pdf"/>
+  </entry>
   <entry>
     <title>The Daily Brief — 2026-12-07</title>
     <id>urn:daily-brief:2026-12-07</id>
