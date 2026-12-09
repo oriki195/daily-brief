@@ -19,7 +19,7 @@ Discard anything whose page date you can't confirm as recent.
 | id | title (he) | title_alt | articles | where to look |
 |---|---|---|---|---|
 | israel | ישראל | Israel | lead + 3–4 | ynet, הארץ, ישראל היום, מעריב, וואלה, כאן, N12, Times of Israel |
-| world | עולם | World | lead + 2 + "בקצרה" (4–5 items) | Reuters, AP, BBC, Euronews, Al Jazeera, Anadolu |
+| world | עולם | World | lead + 2 + "בקצרה" (4–5 items) | Reuters, AP, BBC, Euronews, Anadolu |
 | ai | בינה מלאכותית וטק | AI & Tech | lead + 2 + "בקצרה" | The Verge, TechCrunch, Ars Technica, company blogs, AI newsletters, Hacker News |
 | llm | LLM והסקה | LLM & Inference | lead + 2 + "בקצרה" | model releases (open and closed weights: size, context, price per million tokens), inference engines (llama.cpp, vLLM, SGLang, Ollama, TensorRT-LLM), serving/quantization techniques, inference hardware and local-AI boxes. Sources: Hugging Face blog, GitHub releases, LMSYS, Simon Willison, Latent Space, Hacker News, vendor blogs |
 | il-tech | הייטק ישראלי | Israeli tech | lead + 2 | גיקטיים, כלכליסט, גלובס, ynet כלכלה |
@@ -28,6 +28,11 @@ Discard anything whose page date you can't confirm as recent.
 | science | מדע | Science | lead + 1 | ScienceDaily, Phys.org, Quanta, Universe Today, Nature news. Physics and space preferred. |
 
 Ori likes gadgets, AI coding/agents and LLM inference (a major section — give it real depth: what changed, numbers, why it matters to someone running models); bias those sections toward developer-relevant items.
+
+## Excluded sources
+Never use, cite or quote **Al Jazeera** (any language edition, including AJ+ and Al Jazeera Mubasher).
+That covers article sources, `source` lines and "איך זה סוקר" tiles. If a story is reported only there,
+find it elsewhere or drop it.
 
 ## 2. "איך זה סוקר" coverage block
 For the **Israel lead** (and a second Israel story or a world story when outlets clearly diverge),
