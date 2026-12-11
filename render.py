@@ -78,7 +78,7 @@ a { color: inherit; text-decoration: none; }
 /* ---------- sections ---------- */
 section.sec { margin-top: 10pt; }
 section.sec:first-of-type { break-before: page; margin-top: 0; }
-.sec-head { break-after: avoid; }
+.sec-head { break-after: avoid; break-inside: avoid; page-break-inside: avoid; }
 article { break-inside: auto; }
 h2, .dek { break-after: avoid; }
 .src { break-before: avoid; }
