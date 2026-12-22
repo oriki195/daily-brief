@@ -110,7 +110,7 @@ ul.brief li::before { content: "■  "; font-size: 5pt; vertical-align: 1.5pt; }
 .src { font: 500 6.4pt 'Heebo'; color: #333; margin-top: 2pt; letter-spacing: .02em; }
 .src a { border-bottom: .4pt solid #666; }
 .cov { margin: 5pt 0 3pt; border-top: 1.4pt solid #000; padding-top: 3pt; font-size: 0; }
-.cov-h { font: 800 8pt 'Heebo'; margin-bottom: 3pt; overflow: hidden; }
+.cov-h { font: 800 8pt 'Heebo'; margin-bottom: 3pt; overflow: hidden; break-after: avoid; page-break-after: avoid; }
 .cov-n { font: 400 6pt 'Heebo'; color: #444; float: left; padding-top: 1.5pt; }
 .tile { display: inline-block; vertical-align: top; width: 48.5%%; box-sizing: border-box; border: .7pt solid #000;
         padding: 3pt 4pt; margin: 0 0 3pt; min-height: 52pt; break-inside: avoid; font-size: 8pt; line-height: 1.3; }
