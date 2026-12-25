@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
   <id>urn:daily-brief:catalog</id>
   <title>The Daily Brief</title>
-  <updated>2026-12-25T04:34:57Z</updated>
+  <updated>2026-12-25T04:35:17Z</updated>
   <link rel="self" href="https://oriki195.github.io/daily-brief/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://oriki195.github.io/daily-brief/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
