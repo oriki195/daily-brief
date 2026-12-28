@@ -3,7 +3,15 @@
   <title>The Daily Brief</title>
   <link>https://oriki195.github.io/daily-brief/</link>
   <description>Daily Hebrew + English news brief, laid out for the Boox Go 7</description>
-  <lastBuildDate>Sun, 27 Dec 2026 04:32:04 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 04:35:51 +0000</lastBuildDate>
+  <item>
+    <title>The Daily Brief — Monday, 28 December 2026</title>
+    <link>https://oriki195.github.io/daily-brief/issues/brief-2026-12-28.pdf</link>
+    <guid isPermaLink="true">https://oriki195.github.io/daily-brief/issues/brief-2026-12-28.pdf</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 +0200</pubDate>
+    <description>Monday, 28 December 2026 edition (PDF)</description>
+    <enclosure url="https://oriki195.github.io/daily-brief/issues/brief-2026-12-28.pdf" length="291161" type="application/pdf"/>
+  </item>
   <item>
     <title>The Daily Brief — Sunday, 27 December 2026</title>
     <link>https://oriki195.github.io/daily-brief/issues/brief-2026-12-27.pdf</link>
@@ -107,13 +115,5 @@
     <pubDate>Tue, 15 Dec 2026 07:00:00 +0200</pubDate>
     <description>Tuesday, 15 December 2026 edition (PDF)</description>
     <enclosure url="https://oriki195.github.io/daily-brief/issues/brief-2026-12-15.pdf" length="292208" type="application/pdf"/>
-  </item>
-  <item>
-    <title>The Daily Brief — Monday, 14 December 2026</title>
-    <link>https://oriki195.github.io/daily-brief/issues/brief-2026-12-14.pdf</link>
-    <guid isPermaLink="true">https://oriki195.github.io/daily-brief/issues/brief-2026-12-14.pdf</guid>
-    <pubDate>Mon, 14 Dec 2026 07:00:00 +0200</pubDate>
-    <description>Monday, 14 December 2026 edition (PDF)</description>
-    <enclosure url="https://oriki195.github.io/daily-brief/issues/brief-2026-12-14.pdf" length="289825" type="application/pdf"/>
   </item>
 </channel></rss>
